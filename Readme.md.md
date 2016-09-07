@@ -1,4 +1,9 @@
 # Ivy
+A simple telegram bot that can help you remember the English vocabulary.    
+
+<p align="center">
+  <img src="https://github.com/SunnerLi/Vivian/blob/master/Android/Vivian/app/src/main/res/drawable/vivian_icon_small.png"/>
+</p>
 
 Abstract
 ---------------------
