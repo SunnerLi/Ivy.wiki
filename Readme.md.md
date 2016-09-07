@@ -1,5 +1,5 @@
 # Ivy
-[![Packagist](https://img.shields.io/badge/CheckStyle-passing-red.svg)]()
+[![Packagist](https://img.shields.io/badge/CheckStyle-passing-red.svg)]()    
 A simple telegram bot that can help you remember the English vocabulary.    
 
 <p align="center">
