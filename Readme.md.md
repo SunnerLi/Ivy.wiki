@@ -1,5 +1,5 @@
 # Ivy
-A simple telegram bot that can help you remember the English vocabulary.    
+### A simple telegram bot that can help you remember the English vocabulary.    
 [![Packagist](https://img.shields.io/badge/CheckStyle-passing-red.svg)]()
 
 <p align="center">
